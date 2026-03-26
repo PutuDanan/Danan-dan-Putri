@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aldo & Celine — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div id="scroll-progress"><div id="scroll-bar"></div></div>
+
+  <!-- ========== PARTICLES CANVAS ========== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ========== OPENING COVER ========== -->
+  <section id="cover" class="cover-section">
+    <div class="cover-bg">
+      <img
+        src="https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1600&q=80"
+        alt="Wedding background"
+        class="cover-img"
+      />
+      <div class="cover-overlay"></div>
+    </div>
+
+    <div class="cover-content">
+      <p class="cover-pre animate-in" style="--delay:0.4s">— You are cordially invited —</p>
+
+      <h1 class="couple-names animate-in" style="--delay:0.8s">
+        <span class="name-left">Aldo</span>
+        <span class="ampersand">&amp;</span>
+        <span class="name-right">Celine</span>
+      </h1>
+
+      <p class="cover-tagline animate-in" style="--delay:1.2s">"Two Souls, One Journey"</p>
+
+      <div class="cover-date animate-in" style="--delay:1.5s">
+        <span class="date-line"></span>
+        <span class="date-text">June 15, 2026 · Bali</span>
+        <span class="date-line"></span>
+      </div>
+
+      <button id="open-btn" class="btn-open animate-in" style="--delay:1.9s">
+        <span>Open Invitation</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Floating decorative lines -->
+    <div class="deco-corner deco-tl"></div>
+    <div class="deco-corner deco-tr"></div>
+    <div class="deco-corner deco-bl"></div>
+    <div class="deco-corner deco-br"></div>
+  </section>
+
+  <!-- ========== MAIN CONTENT (hidden until opened) ========== -->
+  <div id="main-content" class="main-content hidden">
+
+    <!-- ========== NAV ========== -->
+    <nav id="nav" class="site-nav">
+      <div class="nav-inner">
+        <span class="nav-logo">A &amp; C</span>
+        <ul class="nav-links">
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#details">Details</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#rsvp">RSVP</a></li>
+        </ul>
+        <!-- Music toggle -->
+        <button id="music-btn" class="music-btn" title="Toggle music">
+          <svg id="music-icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+          </svg>
+          <svg id="music-icon-off" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+            <line x1="2" y1="2" x2="22" y2="22"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ========== HERO BANNER (post-open) ========== -->
+    <section class="hero-banner reveal-section">
+      <div class="hero-banner-bg">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=80" alt="Wedding" />
+        <div class="hero-banner-overlay"></div>
+      </div>
+      <div class="hero-banner-text">
+        <p class="hero-eyebrow">The Wedding of</p>
+        <h2 class="hero-title">Aldo &amp; Celine</h2>
+        <p class="hero-sub">June 15, 2026 · The Royal Garden, Bali</p>
+      </div>
+    </section>
+
+    <!-- ========== STORY SECTION ========== -->
+    <section id="story" class="story-section">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">How It Began</p>
+        <h2 class="section-title">Our Story</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-image">
+            <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=800&q=80" alt="First Meet" />
+            <div class="img-glow"></div>
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2019 · Spring</span>
+            <h3 class="tl-title">First Meet</h3>
+            <p class="tl-text">It was a quiet Sunday afternoon at a small café in Jakarta when our eyes met across the room. Neither of us knew that a simple smile would change everything forever.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-item--right reveal-right">
+          <div class="timeline-image">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800&q=80" alt="Relationship" />
+            <div class="img-glow"></div>
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2021 · Summer</span>
+            <h3 class="tl-title">Growing Together</h3>
+            <p class="tl-text">Two years of adventures, laughter, and learning each other's silences. From weekend escapes to late-night conversations — we found in each other, a home.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-image">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800&q=80" alt="Engagement" />
+            <div class="img-glow"></div>
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2024 · December</span>
+            <h3 class="tl-title">The Proposal</h3>
+            <p class="tl-text">Under the stars on a private beach in Bali, with the ocean whispering around us, Aldo got down on one knee. Celine said yes before he could finish the question.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== DIVIDER ========== -->
+    <div class="scene-divider">
+      <div class="divider-ornament">
+        <span class="divider-line"></span>
+        <svg viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="6" stroke="#c8a96a" stroke-width="1"/>
+          <circle cx="20" cy="20" r="12" stroke="#c8a96a" stroke-width="0.5" opacity="0.5"/>
+          <circle cx="20" cy="20" r="18" stroke="#c8a96a" stroke-width="0.3" opacity="0.3"/>
+        </svg>
+        <span class="divider-line"></span>
+      </div>
+    </div>
+
+    <!-- ========== WEDDING DETAILS ========== -->
+    <section id="details" class="details-section">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Mark Your Calendar</p>
+        <h2 class="section-title">Wedding Details</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-card reveal-up" style="--card-delay:0.1s">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3>Date</h3>
+          <p>Monday</p>
+          <p class="card-highlight">June 15, 2026</p>
+        </div>
+
+        <div class="detail-card reveal-up" style="--card-delay:0.25s">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3>Time</h3>
+          <p>Ceremony begins at</p>
+          <p class="card-highlight">4:00 PM WITA</p>
+        </div>
+
+        <div class="detail-card reveal-up" style="--card-delay:0.4s">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <h3>Venue</h3>
+          <p>The Royal Garden</p>
+          <p class="card-highlight">Ubud, Bali</p>
+        </div>
+
+        <div class="detail-card reveal-up" style="--card-delay:0.55s">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>Dress Code</h3>
+          <p>Formal Attire</p>
+          <p class="card-highlight">Gold & White</p>
+        </div>
+      </div>
+
+      <div class="add-calendar-wrap reveal-up">
+        <button class="btn-calendar" id="calendar-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="4" width="18" height="18" rx="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+            <line x1="12" y1="14" x2="12" y2="18"/>
+            <line x1="10" y1="16" x2="14" y2="16"/>
+          </svg>
+          Add to Calendar
+        </button>
+      </div>
+    </section>
+
+    <!-- ========== COUNTDOWN ========== -->
+    <section class="countdown-section">
+      <div class="countdown-bg">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=80" alt="Background" />
+        <div class="countdown-overlay"></div>
+      </div>
+      <div class="countdown-inner reveal-up">
+        <p class="countdown-label">The Big Day Is In</p>
+        <div class="countdown-timer" id="countdown">
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-days">000</span>
+            <span class="countdown-unit-label">Days</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-hours">00</span>
+            <span class="countdown-unit-label">Hours</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-mins">00</span>
+            <span class="countdown-unit-label">Minutes</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-unit">
+            <span class="countdown-num" id="cd-secs">00</span>
+            <span class="countdown-unit-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section id="gallery" class="gallery-section">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Our Moments</p>
+        <h2 class="section-title">Gallery</h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="gallery-grid reveal-up">
+        <div class="gallery-item gi-tall">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80" alt="Wedding couple" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&q=80" alt="Wedding decor" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80" alt="Couple" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item gi-wide">
+          <img src="https://images.unsplash.com/photo-1460978812857-470ed1c77af0?w=1200&q=80" alt="Wedding flowers" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Portrait" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item gi-tall">
+          <img src="https://images.unsplash.com/photo-1494236480509-6b843b95f8b0?w=800&q=80" alt="Romantic scene" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Wedding dinner" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=800&q=80" alt="Celebration" />
+          <div class="gallery-overlay"><span>✦</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RSVP ========== -->
+    <section id="rsvp" class="rsvp-section">
+      <div class="rsvp-bg-deco"></div>
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Will You Be There?</p>
+        <h2 class="section-title">RSVP</h2>
+        <div class="gold-divider"></div>
+        <p class="rsvp-subtitle">Please confirm your attendance by May 15, 2026</p>
+      </div>
+
+      <form id="rsvp-form" class="rsvp-form reveal-up" novalidate>
+        <div class="form-group">
+          <label for="rsvp-name">Full Name</label>
+          <input type="text" id="rsvp-name" name="name" placeholder="Your full name" autocomplete="off" />
+          <span class="field-err" id="err-name"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="rsvp-email">Email Address</label>
+          <input type="email" id="rsvp-email" name="email" placeholder="your@email.com" autocomplete="off" />
+          <span class="field-err" id="err-email"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Will you attend?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="attendance" value="yes" />
+              <span class="radio-custom"></span>
+              <span>Joyfully Accept</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="attendance" value="no" />
+              <span class="radio-custom"></span>
+              <span>Regretfully Decline</span>
+            </label>
+          </div>
+          <span class="field-err" id="err-attend"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="rsvp-guests">Number of Guests</label>
+          <select id="rsvp-guests" name="guests">
+            <option value="">Select…</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="rsvp-message">Leave a Message</label>
+          <textarea id="rsvp-message" name="message" rows="4" placeholder="Share your wishes for the couple…"></textarea>
+        </div>
+
+        <button type="submit" class="btn-rsvp">
+          <span>Send with Love</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+
+        <div id="rsvp-success" class="rsvp-success hidden">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          <p>Thank you! We can't wait to celebrate with you. 💛</p>
+        </div>
+      </form>
+    </section>
+
+    <!-- ========== CLOSING QUOTE ========== -->
+    <section class="quote-section">
+      <div class="quote-bg">
+        <img src="https://images.unsplash.com/photo-1525772764200-be829a350797?w=1600&q=80" alt="Closing" />
+        <div class="quote-overlay"></div>
+      </div>
+      <div class="quote-inner reveal-up">
+        <div class="quote-mark open">"</div>
+        <blockquote class="quote-text">
+          I have found the one whom my soul loves.
+        </blockquote>
+        <p class="quote-source">— Song of Solomon 3:4</p>
+        <div class="quote-mark close">"</div>
+        <div class="quote-names">Aldo &amp; Celine · June 15, 2026</div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+      <p class="footer-names">Aldo &amp; Celine</p>
+      <p class="footer-tagline">"Two Souls, One Journey"</p>
+      <p class="footer-copy">Made with love · Bali 2026</p>
+    </footer>
+
+  </div><!-- /main-content -->
+
+  <!-- ========== CALENDAR MODAL ========== -->
+  <div id="cal-modal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <button class="modal-close" id="cal-close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <h3>Add to Calendar</h3>
+      <p>Aldo &amp; Celine Wedding · June 15, 2026</p>
+      <div class="cal-options">
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Aldo+%26+Celine+Wedding&dates=20260615T080000Z/20260615T160000Z&details=Wedding+Ceremony&location=The+Royal+Garden,+Ubud,+Bali" target="_blank" class="cal-btn">Google Calendar</a>
+        <a href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ASUMMARY:Aldo %26 Celine Wedding%0ADTSTART:20260615T160000%0ADTEND:20260615T230000%0ALOCATION:The Royal Garden, Ubud, Bali%0ADESCRIPTION:Wedding Ceremony%0AEND:VEVENT%0AEND:VCALENDAR" download="wedding.ics" class="cal-btn">Apple / iCal</a>
+        <a href="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=Aldo+%26+Celine+Wedding&startdt=2026-06-15T16:00:00&enddt=2026-06-15T23:00:00&location=The+Royal+Garden+Bali" target="_blank" class="cal-btn">Outlook</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
